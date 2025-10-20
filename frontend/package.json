@@ -1,0 +1,9 @@
+{
+  "name": "cepas-mobile-flutter",
+  "version": "1.0.0",
+  "description": "Flutter app for CEPAS - Projeto movido para Flutter",
+  "scripts": {
+    "note": "Este diretório agora contém um projeto Flutter. Use 'flutter run' para executar."
+  },
+  "private": true
+}

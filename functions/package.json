@@ -1,0 +1,27 @@
+{
+  "name": "cepas-functions",
+  "version": "1.0.0",
+  "description": "Firebase Functions para aplicativo CEPAS - Backend Oracle",
+  "main": "index.js",
+  "engines": {
+    "node": "18"
+  },
+  "scripts": {
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "dependencies": {
+    "firebase-functions": "^4.5.0",
+    "firebase-admin": "^11.11.0",
+    "express": "^5.1.0",
+    "cors": "^2.8.5",
+    "oracledb": "^6.9.0"
+  },
+  "devDependencies": {
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
